@@ -22,6 +22,31 @@
 .download-list{display:grid;gap:8px}.download-row{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:18px;padding:13px 15px;border:1px solid #ddd;border-radius:4px;background:#fff}.download-row h3{font-size:14px;margin:0 0 3px;overflow-wrap:anywhere}.download-row p{font-size:11px;color:#626a65;margin:0}.file-size{font:500 13px 'Inter Tight',sans-serif;white-space:nowrap}.small-btn{display:inline-block;padding:7px 10px;border:1px solid #aaa;border-radius:4px;background:#fff;font-size:12px;white-space:nowrap}.pill{display:inline-block;padding:1px 6px;border:1px solid #aaa;border-radius:3px;font-size:10px}.series-selector{display:grid;grid-template-columns:1fr;border-top:1px solid #ddd}.series-choice{display:flex;gap:14px;align-items:center;padding:1px 9px;border-bottom:1px solid #ddd;cursor:pointer}
 
 
+.info-card:has(> .info-card-illust) {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-card:has(> .info-card-illust) > p {
+    margin-bottom: 12px;
+}
+
+.info-card-illust {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    margin-top: auto;
+    border-radius: 4px;
+    background: #f4f5f4;
+}
+
+.lite-comparison .button-availability {
+    text-align: center;
+    white-space: nowrap;
+}
+
 
 .series-choice img{display:block!important;flex:0 0 min(50vw,400px);width:min(40vw,300px)!important;height:90px!important;min-width:140px;object-fit:contain;background:transparent!important;visibility:visible!important;opacity:1!important}
 .series-choice>span{min-width:90px}.series-choice:nth-child(odd){margin-right:0}.series-choice input{margin-top:5px;accent-color:#34463a}

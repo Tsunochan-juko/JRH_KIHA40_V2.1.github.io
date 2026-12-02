@@ -29,7 +29,7 @@
                 <div class="crumb"><a href="https://tsunochan-juko.github.io/distribution.github.io/">朝里重工</a> / 車両パック</div>
                 <div class="eyebrow"></div>
                 <h1>JR北海道 <span style="font-family: 'Usoden Kokutetsu'; font-size: 80%;">キハ40</span>系パック</h1>
-                <div class="hero-actions"><a class="btn btn-primary" href="#download">必要なZIPを見る ↓</a></div>
+                <div class="hero-actions"><a class="btn btn-primary" href="#download">必要なZIPを見る ↓</a><a class="btn" href="#custom-buttons">操作方法</a></div>
             </div>
         </section>
         <section class="section">
@@ -110,6 +110,35 @@
                     </div>
                 </div>
                 <div class="notice" style="margin-top:20px"><strong>ZIPの入れ先：</strong> Minecraftの <code>mods</code> フォルダ。統合版や旧分割版と同時に入れると重複するため、対応する旧ZIPを取り除いてください。ZIP版とフォルダ版もどちらか一方を使用します。</div>
+            </div>
+        </section>
+        <section class="section" id="custom-buttons">
+            <div class="wrap">
+                <div class="section-head">
+                    <div><h2>カスタムボタンの使い方</h2></div>
+                    <p class="section-lead">車両設定のレンチマーク（FUNCTION）を開き、各ボタンで表示される項目を切り替えます。</p>
+                </div>
+                <div class="lite-comparison">
+                    <table>
+                        <caption>通常版・Lite版のボタン一覧</caption>
+                        <thead><tr><th scope="col">ボタン</th><th scope="col">操作と動作</th><th scope="col" class="button-availability">通常版</th><th scope="col" class="button-availability">Lite版</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">前照灯</th><td>「前照灯ON／OFF」を切り替えます。</td><td class="button-availability">●</td><td class="button-availability">●</td></tr>
+                            <tr><th scope="row">後尾灯</th><td>「後尾灯ON／OFF」を切り替えます。</td><td class="button-availability">●</td><td class="button-availability">×</td></tr>
+                            <tr><th scope="row">行先表示</th><td>行先幕を選びます。「none」にすると表示を消せます。</td><td class="button-availability">●</td><td class="button-availability">●</td></tr>
+                            <tr><th scope="row">サボ</th><td>側面のサボを「前乗り前降り1」「前乗り前降り2」「快速」から選びます。</td><td class="button-availability">●</td><td class="button-availability">×</td></tr>
+                            <tr><th scope="row">乗務形態</th><td>「ツーマン／ワンマン」を切り替えます。ワンマンでは先頭車の前側の乗降口だけ開きます。</td><td class="button-availability">●</td><td class="button-availability">●</td></tr>
+                            <tr><th scope="row">締め切り</th><td>「締め切りON」で、その車両を締め切り扱いにします。貫通扉での通り抜けも止まります。</td><td class="button-availability">●</td><td class="button-availability">×</td></tr>
+                            <tr><th scope="row">運賃箱</th><td>「運賃箱格納／運賃箱露出」を切り替えます。</td><td class="button-availability">●</td><td class="button-availability">×</td></tr>
+                            <tr><th scope="row">半自動ドア</th><td>「半自動ON」にすると、許可した側の乗降口を個別に操作できます。</td><td class="button-availability">●<br><small>300・330番台のみ</small></td><td class="button-availability">×</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="download-help">● 使える　× 使えない</p>
+                </div>
+                <details class="lite-details">
+                    <summary>300・330番台で半自動ドアを使う手順</summary>
+                    <p>停車後、通常版でButton9を「半自動ON」にします。RTMの左右ドア操作か、運転台付近の左右別のドアボタンで、開けたい側を許可します。許可された側では、車外ボタンで開き、車内ボタンで開閉できます。運転台で許可を解除すると、その側のドアがすべて閉まります。</p>
+                </details>
             </div>
         </section>
         <section class="section" id="download">
